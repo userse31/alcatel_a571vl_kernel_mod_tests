@@ -6,7 +6,7 @@ COMPILING THIS PHONE'S KERNEL WAS AN ABSOLUTE BI-
 
 Anyway, you need the kernel source code, cross compiler, and the "Module.symvers" ripped from the phone's precompiled kernel.
 
--The Kernel: git clone https://github.com/N939sc-dev/android_kernel_zte_msm8916.git
+-The Kernel: ~~git clone https://github.com/N939sc-dev/android_kernel_zte_msm8916.git~~ The phone uses an MSM8909, not an MSM8916! What was I thinking!? Atleast it still works....
 -The cross compiler: https://bitbucket.org/matthewdalex/arm-linux-androideabi-4.9/src/master/
 
 Copy the supplied "stock_config.txt" to the root of the kernel source directory. Run "make ARCH=arm SUBARCH=arm CROSS_COMPILE=<cross compiler prefix>" it'll rerun the config process. Just hold "enter" down, we don't mind all too much if the compiled kernel is correct or not. Just "let it do it's thing".
